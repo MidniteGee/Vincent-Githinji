@@ -19,7 +19,13 @@
       type="image/x-icon"
     />
     <title>Vincent Githinji – Developer Portfolio & Resume HTML Template</title>
-  <link href="assets/css/index.css" rel="stylesheet"></head>
+    <!-- Preload critical CSS -->
+    <link rel="preload" href="assets/css/index.css" as="style">
+    <link href="assets/css/index.css" rel="stylesheet">
+    <!-- Preconnect to external resources if needed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+</head>
   <body
     class="bg-gradient-to-br from-gray-50 via-blue-50 to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 text-gray-900 dark:text-gray-100 overflow-x-hidden"
   >
@@ -4061,5 +4067,7 @@
         />
       </svg>
     </button>
-  <script defer src="index.js"></script></body>
+    <!-- Defer non-critical JavaScript -->
+    <script defer src="index.js"></script>
+  </body>
 </html>
